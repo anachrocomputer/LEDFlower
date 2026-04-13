@@ -1,7 +1,7 @@
 ![Static Badge](https://img.shields.io/badge/MCU-ATmega328-green "MCU:ATmega328")
 ![Static Badge](https://img.shields.io/badge/BOARD-Arduino-green "BOARD:Arduino")
-![Static Badge](https://img.shields.io/badge/DISPLAY-KYX-1514AYG-green "DISPLAY:KYX-1514AYG")
-![Static Badge](https://img.shields.io/badge/DISPLAY-KYX-2232AS-green "DISPLAY:KYX-2232AS")
+![Static Badge](https://img.shields.io/badge/DISPLAY-KYX1514AYG-green "DISPLAY:KYX-1514AYG")
+![Static Badge](https://img.shields.io/badge/DISPLAY-KYX2232AS-green "DISPLAY:KYX-2232AS")
 
 # LEDFlower #
 
