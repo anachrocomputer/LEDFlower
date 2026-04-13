@@ -34,6 +34,6 @@ The Arduino sketch makes the "fan" spin and blinks the arrows.
 | D19/A5  | PETALF     | 6           |           |
 | GND     | GND        | 11, 12      | 1, 3      |
 
-300&Omega; resistors in series with each LED.
+330&Omega; resistors in series with each LED.
 
 
