@@ -14,8 +14,9 @@
 #define PETALI (11)     // Pin 9
 #define PISTIL (12)     // Pin 10 Central yellow LED
 
-#define LEFTARROW  (2)  // Left-pointing arrow on KYX-2232AS
-#define RIGHTARROW (3)  // Right-pointing arrow on KYX-2232AS
+#define LEFTARROW  (2)  // Pin 4 Left-pointing arrow on KYX-2232AS
+#define RIGHTARROW (3)  // Pin 2 Right-pointing arrow on KYX-2232AS
+                        // (pins 1 and 3 are GND)
 
 void setup(void)
 {
